@@ -1,0 +1,18 @@
+<%- include('partials/header') %>
+
+    <main class="container">
+        <div class="glass"
+            style="max-width: 600px; margin: 4rem auto; padding: 4rem; text-align: center; border-radius: 40px;">
+            <span style="font-size: 5rem;">🌿</span>
+            <h1 style="color: var(--primary); margin: 2rem 0;">Order Confirmed!</h1>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem; color: #666;">Thank you for your purchase. Your green
+                friends are being carefully packed.</p>
+            <div
+                style="background: #f8fcf8; padding: 1.5rem; border-radius: 15px; font-weight: 700; color: var(--primary); margin-bottom: 3rem;">
+                Order ID: <%= orderId %>
+            </div>
+            <a href="/" class="btn">Return Home</a>
+        </div>
+    </main>
+
+    <%- include('partials/footer') %>

@@ -1,0 +1,35 @@
+<%- include('partials/header') %>
+
+    <main class="container">
+        <div class="glass"
+            style="max-width: 800px; margin: 0 auto; padding: 4rem; text-align: center; border-radius: 40px;">
+            <h1 style="color: var(--primary); font-size: 3.5rem; margin-bottom: 1.5rem;">Find Your Perfect Match</h1>
+            <p style="font-size: 1.2rem; margin-bottom: 3rem; color: #666;">Not sure which plant is right for you?
+                Answer a few questions and our AI will recommend the best green friends for your space.</p>
+
+            <div id="quiz-step"
+                style="text-align: left; background: #fff; padding: 3rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <h3 style="margin-bottom: 2rem;">Question 1: How much natural light does your space get?</h3>
+                <div style="display: grid; gap: 1rem;">
+                    <button class="btn"
+                        style="background: #f8fcf8; color: var(--text); border: 2px solid transparent; text-align: left; padding: 1.5rem;"
+                        onclick="next()">Low Light (No windows near)</button>
+                    <button class="btn"
+                        style="background: #f8fcf8; color: var(--text); border: 2px solid transparent; text-align: left; padding: 1.5rem;"
+                        onclick="next()">Medium Light (North facing)</button>
+                    <button class="btn"
+                        style="background: #f8fcf8; color: var(--text); border: 2px solid transparent; text-align: left; padding: 1.5rem;"
+                        onclick="next()">Bright Light (South facing)</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function next() {
+            alert("This is a demo quiz. Our AI suggests: Snake Plant!");
+            window.location.href = "/product/2";
+        }
+    </script>
+
+    <%- include('partials/footer') %>

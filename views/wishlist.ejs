@@ -1,0 +1,33 @@
+<%- include('partials/header') %>
+
+    <main class="container">
+        <h1 style="font-size: 3.5rem; color: var(--primary); margin-bottom: 3rem;">My Wishlist</h1>
+
+        <% if (wishlist.length===0) { %>
+            <div class="glass" style="padding: 4rem; text-align: center; border-radius: 30px;">
+                <p style="font-size: 1.2rem; color: #666; margin-bottom: 2rem;">Empty for now! Save items you love for
+                    later.</p>
+                <a href="/shop" class="btn">Browse Shop</a>
+            </div>
+            <% } else { %>
+                <div class="plant-grid">
+                    <% wishlist.forEach(plant=> { %>
+                        <div class="plant-card">
+                            <img src="<%= plant.image %>" alt="<%= plant.name %>" class="plant-image">
+                            <div class="plant-info">
+                                <h3>
+                                    <%= plant.name %>
+                                </h3>
+                                <p class="price">$<%= plant.price.toFixed(2) %>
+                                </p>
+                                <br>
+                                <a href="/product/<%= plant.id %>" class="btn"
+                                    style="width: 100%; text-align: center; padding: 0.5rem;">View Plant</a>
+                            </div>
+                        </div>
+                        <% }) %>
+                </div>
+                <% } %>
+    </main>
+
+    <%- include('partials/footer') %>

@@ -1,0 +1,33 @@
+<%- include('partials/header') %>
+
+    <main class="container">
+        <div
+            style="background: var(--primary); color: white; border-radius: 40px; padding: 5rem; text-align: center; margin-bottom: 4rem;">
+            <h1 style="font-size: 4rem; margin-bottom: 1.5rem;">Leaf & Bloom Rewards</h1>
+            <p style="font-size: 1.5rem; opacity: 0.9;">Green points for a greener home. Join our loyalty program today.
+            </p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;">
+            <div class="glass" style="padding: 3rem; border-radius: 30px;">
+                <h2 style="color: var(--primary); margin-bottom: 2rem;">Your Points</h2>
+                <div style="font-size: 5rem; font-weight: 700; color: var(--accent); margin-bottom: 1rem;">250</div>
+                <p style="color: #666; margin-bottom: 2rem;">You're just 50 points away from a $10 discount!</p>
+                <button class="btn" style="width: 100%; border: none;">Redeem Points</button>
+            </div>
+
+            <div class="glass" style="padding: 3rem; border-radius: 30px; border: 2.5px solid var(--accent);">
+                <h2 style="color: var(--primary); margin-bottom: 2rem;">Refer a Friend</h2>
+                <p style="margin-bottom: 2rem; color: #444;">Give your friends $15 off their first order and get 100
+                    points for every successful referral.</p>
+                <div
+                    style="background: #f8fcf8; padding: 1rem; border-radius: 10px; border: 1px dashed #ccc; text-align: center; color: var(--accent); font-weight: 700; margin-bottom: 2rem;">
+                    LEAF-FRIEND-2026
+                </div>
+                <button class="btn" style="width: 100%; border: none; background: var(--accent);">Copy Referral
+                    Link</button>
+            </div>
+        </div>
+    </main>
+
+    <%- include('partials/footer') %>

@@ -1,0 +1,57 @@
+<%- include('partials/header') %>
+
+    <main class="container">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h1 style="font-size: 4rem; color: var(--primary); text-align: center; margin-bottom: 4rem;">Smart Plant
+                Care</h1>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;">
+                <!-- AI Identifier -->
+                <div class="glass" style="padding: 3rem; border-radius: 40px;">
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <span style="font-size: 4rem;">📸</span>
+                        <h2 style="color: var(--primary); margin-top: 1rem;">AI Plant Identifier</h2>
+                    </div>
+                    <p style="margin-bottom: 2rem; color: #666;">Upload a photo of your plant and our AI will identify
+                        the species and current health status instantly.</p>
+                    <div
+                        style="border: 2px dashed var(--accent); padding: 3rem; border-radius: 20px; text-align: center; cursor: pointer;">
+                        <p>Click or Drag to Upload</p>
+                    </div>
+                    <button class="btn" style="width: 100%; margin-top: 2rem; border: none;">Scan Plant</button>
+                </div>
+
+                <!-- Virtual Placement -->
+                <div class="glass" style="padding: 3rem; border-radius: 40px; background: #2d5a27; color: white;">
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <span style="font-size: 4rem;">🥽</span>
+                        <h2 style="color: white; margin-top: 1rem;">Virtual Placement</h2>
+                    </div>
+                    <p style="margin-bottom: 2rem; opacity: 0.8;">Use Augmented Reality to see how a plant looks in your
+                        living room before buying.</p>
+                    <div
+                        style="background: rgba(255,255,255,0.1); padding: 3rem; border-radius: 20px; text-align: center;">
+                        <p>Open AR Camera</p>
+                    </div>
+                    <button class="btn"
+                        style="width: 100%; margin-top: 2rem; background: white; color: var(--primary); border: none;">Launch
+                        AR Preview</button>
+                </div>
+            </div>
+
+            <!-- Chatbot Mock -->
+            <div class="glass"
+                style="margin-top: 4rem; padding: 2rem; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center;">
+                    <span style="font-size: 3rem; margin-right: 2rem;">🤖</span>
+                    <div>
+                        <h3 style="color: var(--primary);">Plant Care Assistant</h3>
+                        <p style="color: #666;">Need help? Talk to our nursery experts via chat.</p>
+                    </div>
+                </div>
+                <button class="btn" style="border: none;">Open Chat</button>
+            </div>
+        </div>
+    </main>
+
+    <%- include('partials/footer') %>

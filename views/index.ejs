@@ -1,0 +1,59 @@
+<%- include('partials/header') %>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Bringing Nature<br>into your Home</h1>
+                <p>Discover a curated collection of premium indoor plants and trees.</p>
+                <br>
+                <a href="/shop" class="btn">Shop the Collection</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&q=80&w=1600"
+                    alt="Featured Plant"
+                    style="width: 110%; height: auto; border-radius: 40px; transform: translateX(10%); box-shadow: 0 40px 80px rgba(0,0,0,0.15);">
+            </div>
+        </section>
+
+        <section style="margin-bottom: 8rem;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem;">
+                <div>
+                    <h2 style="font-size: 3rem; color: var(--primary);">Seasonal Recommendations</h2>
+                    <p style="color: #666; font-size: 1.2rem;">Our experts' top picks for this season.</p>
+                </div>
+                <a href="/shop" style="color: var(--accent); font-weight: 700;">View All →</a>
+            </div>
+            <div class="plant-grid">
+                <% plants.slice(0, 4).forEach(plant=> { %>
+                    <a href="/product/<%= plant.id %>" class="plant-card">
+                        <img src="<%= plant.image %>" alt="<%= plant.name %>" class="plant-image">
+                        <div class="plant-info">
+                            <h3>
+                                <%= plant.name %>
+                            </h3>
+                            <p class="price">$<%= plant.price.toFixed(2) %>
+                            </p>
+                        </div>
+                    </a>
+                    <% }) %>
+            </div>
+        </section>
+
+        <!-- Smart Features Teaser -->
+        <section style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-bottom: 8rem;">
+            <div class="glass" style="padding: 4rem; border-radius: 40px; background: var(--primary); color: white;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">AI Plant Identifier</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 2.5rem; opacity: 0.9;">Take a photo, identify the plant, and
+                    get instant care reminders. Smart gardening starts here.</p>
+                <a href="/tools" class="btn" style="background: white; color: var(--primary);">Try AI ID</a>
+            </div>
+            <div class="glass" style="padding: 4rem; border-radius: 40px; border: 2px solid var(--primary);">
+                <h2 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1.5rem;">Perfect Match Quiz</h2>
+                <p style="font-size: 1.2rem; color: #444; margin-bottom: 2.5rem;">Answer 5 questions and find the green
+                    companion that fits your personality and home.</p>
+                <a href="/quiz" class="btn">Take the Quiz</a>
+            </div>
+        </section>
+    </main>
+
+    <%- include('partials/footer') %>

@@ -1,0 +1,42 @@
+<%- include('partials/header') %>
+
+    <main class="container">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h1 style="font-size: 3.5rem; color: var(--primary); margin-bottom: 2rem;">Track Your Order</h1>
+            <p style="font-size: 1.2rem; color: #666; margin-bottom: 4rem;">Enter your Order ID to see the journey of
+                your plants.</p>
+
+            <div class="glass" style="padding: 4rem; border-radius: 30px; text-align: left;">
+                <div style="margin-bottom: 2rem;">
+                    <input type="text" placeholder="Order ID (e.g. LB-123456)"
+                        style="font-size: 1.2rem; padding: 1.5rem;">
+                </div>
+                <button class="btn" style="width: 100%; border: none;"
+                    onclick="alert('Searching for your plants...')">Track Now</button>
+
+                <div style="margin-top: 4rem; border-left: 3px solid var(--primary-light); padding-left: 2rem;">
+                    <div style="margin-bottom: 2rem; position: relative;">
+                        <span
+                            style="position: absolute; left: -2.3rem; top: 0; background: var(--primary); border-radius: 50%; width: 12px; height: 12px;"></span>
+                        <h4 style="color: var(--primary);">Placed</h4>
+                        <p style="font-size: 0.9rem; opacity: 0.7;">Order received and confirmed.</p>
+                    </div>
+                    <div style="margin-bottom: 2rem; position: relative;">
+                        <span
+                            style="position: absolute; left: -2.3rem; top: 0; background: #ddd; border-radius: 50%; width: 12px; height: 12px;"></span>
+                        <h4 style="color: #888;">Nursery Preparation</h4>
+                        <p style="font-size: 0.9rem; opacity: 0.7;">Carefully selecting the healthiest plants for you.
+                        </p>
+                    </div>
+                    <div style="position: relative;">
+                        <span
+                            style="position: absolute; left: -2.3rem; top: 0; background: #ddd; border-radius: 50%; width: 12px; height: 12px;"></span>
+                        <h4 style="color: #888;">Out for Delivery</h4>
+                        <p style="font-size: 0.9rem; opacity: 0.7;">Coming soon to your doorstep.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <%- include('partials/footer') %>
